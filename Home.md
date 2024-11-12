@@ -1,3 +1,6 @@
+file:///home/smoge/pictures/Screenshot%202024-11-12%20at%2014-22-04%20Instagram.png
+
+![Screenshot from 2024-08-27 20-41-28](https://github.com/user-attachments/assets/dfba0d2a-7e97-4779-8744-f305cdc8f5b8)
 
 Welcome to the wiki! 
 
